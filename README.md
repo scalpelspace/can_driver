@@ -95,11 +95,12 @@ Local code DBCs are implemented in the following files
 
 > **Note:**
 > 1. The message array is generated with `--symbol-name allocation_dbc` to avoid
-     symbol conflicts with per-device DBC files in the same build (the default
-     symbol name is `dbc_messages`).
+>    symbol conflicts with per-device DBC files in the same build (the default
+>    symbol name is `dbc_messages`).
+
 > 2. The source DBC retains the per-node ADVERTISE and ACK records as the true
-     definition. The generated code DBC uses a deliberate reduction, only
-     maintaining the Node 0 ADVERTISE and ACK records.
+>    definition. The generated code DBC uses a deliberate reduction, only
+>    maintaining the Node 0 ADVERTISE and ACK records.
 
 To create a merged DBC file from multiple sources (git repos)
 [generate_merged_dbc.py](generate_merged_dbc.py) is used.
